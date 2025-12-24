@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Lalezar&display=swap');
+html::-webkit-scrollbar{
+    display: none;
+}
+*{
+    color: #ffffff;
+    font-family: lalezar;
+    text-decoration: none;
+}
+html{
+    background-color: #111111;
+    font-size: 22px;
+    scroll-behavior: smooth;
+}
+.green{
+    color: #09da25;
+}
+.top{
+    margin-left: 40%;
+    margin-top: 17%;
+    margin-bottom: 20%;
+}
+.top h1{
+    font-size: 52px;
+    margin-bottom: -3%;
+}
+.BOYKA{
+    width: 30%;
+    position: absolute;
+    left: 4%;
+    top: 11%;
+    box-shadow: 20px 0px 25px 5px #b39a7b;
+}
+.showfilm{
+    border: 3px solid #09da25;
+    width: 170px;
+    height: 40px;
+    background-color: #09da25;
+    padding: 10px 0px;
+    border-radius: 0.3rem;
+    margin-right: 7.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 5%;
+}
+.showfilm a{color: #111111;}
+.showfilm:hover{
+    background-color: #111111;
+}
+.showfilm:hover a{
+    color: #ffffff;
+}
+.un3{
+    background-color: #111111;
+}
+.un3 a{
+    color: white;
+}
+.un3:hover{
+    background-color: #09da25;
+}
+.un3:hover a{
+    color: #111111;
+}
+.IMGSCOOTADKINS{
+    width: 500px;
+    height: auto;
+    position: absolute;
+    right: 10%;
+    top: 110%;
+    animation: translteYX;
+    animation-timeline: view(60% 0%);
+}
+@keyframes translteYX {
+    from{transform:translateY(25px); filter: blur(15px) saturate(0.1) brightness(0.5);}
+    to{translate: 0 0; filter: none;}
+}
+.aftertop{
+    margin-bottom: 27%;
+}
+.desription{
+    animation: translteX;
+    animation-timeline: view(70% 0%);
+    text-align: right;
+    margin-right: 40%;
+    padding-top: 15%;
+}
+@keyframes translteX {
+    from{translate: 15em; opacity: 0;}
+    to{translate: 0; opacity: 1;}
+}
+a.green{
+    color: #02ff24;
+}
+a.green:hover{
+    color: #dda304;
+}
+.center{
+    margin-bottom:30%;
+    padding-left: 37%;
+    margin-top: 40%;
+}
+.center video{
+    width: 600px;
+    height: auto;
+    position: absolute;
+    left: 4%;
+    top: 200%;
+    box-shadow: 1px 1px 5px white;
+    animation: translteYXs;
+    animation-timeline: view(60% 0%);
+}
+@keyframes translteYXs {
+    from{display: none;transform:translateY(25px); filter: blur(15px) saturate(0.1) brightness(0.5);}
+    to{display: inline-block; translate: 0 0; filter: none;}
+}
+.freespan{
+    position: absolute;
+    left: 5%;
+    top: 263%;
+}
+.end{
+    margin-top: 40%;
+    margin-bottom: 25%;
+    position: relative;
+}
+.end a {
+    transition: all 0.3s ease;
+}
+.end a:hover{
+    color: #09da25;
+}
+.Boyka{
+    right: 5%;
+    top: 0;
+    height: 100%;
+    position: absolute;
+}
+.alert{
+    display: none;
+    text-align: center;
+    margin-top: 20%;
+    background-color: #b39a7b;
+    width: 80%;
+    height: 350px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px 5px #000000;
+    position: fixed;
+    left:5%;
+    top:10%;
+    filter: none;
+}
+.alert *{
+    color: #111111;
+}
+@media (max-width:600px){
+    html{
+        filter: blur(8px) brightness(.1) saturate(0.2) ;
+    }
+    div.alert{
+        filter: none;
+        display: block;
+    }
+}
