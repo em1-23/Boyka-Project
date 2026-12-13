@@ -102,6 +102,7 @@ a.green:hover{
 }
 .center video{
     width: 600px;
+    max-width: 90vw;
     height: auto;
     position: absolute;
     left: 4%;
